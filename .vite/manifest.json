@@ -6,7 +6,7 @@
     "isDynamicEntry": true
   },
   "../../../2026-09-10/est/outputs/portfolio-gabriela-site/node_modules/.pnpm/pdfjs-dist@6.4.299/node_modules/pdfjs-dist/build/pdf.mjs": {
-    "file": "_next/static/chunks/pdf-BFpCIOif.js",
+    "file": "_next/static/chunks/pdf-CppBNoPB.js",
     "name": "pdf",
     "src": "../../../2026-09-10/est/outputs/portfolio-gabriela-site/node_modules/.pnpm/pdfjs-dist@6.4.299/node_modules/pdfjs-dist/build/pdf.mjs",
     "isDynamicEntry": true,
@@ -15,7 +15,7 @@
     ]
   },
   "../../../2026-09-10/est/outputs/portfolio-gabriela-site/node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_00faf19e5ba4318f3329433d3b787334/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-BwZSOgMN.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-B2iqDHo7.js",
     "name": "app-route-prefetch-policy",
     "src": "../../../2026-09-10/est/outputs/portfolio-gabriela-site/node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_00faf19e5ba4318f3329433d3b787334/node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -24,7 +24,7 @@
     ]
   },
   "../../../2026-09-10/est/outputs/portfolio-gabriela-site/node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_00faf19e5ba4318f3329433d3b787334/node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-j9ARRnBM.js",
+    "file": "_next/static/chunks/layout-segment-context-Da_iOkrL.js",
     "name": "layout-segment-context",
     "src": "../../../2026-09-10/est/outputs/portfolio-gabriela-site/node_modules/.pnpm/vinext@1.0.0-beta.5_@vitejs+plugin-react@6.0.2_vite@8.0.13_@types+node@22.19.19_esbuild_00faf19e5ba4318f3329433d3b787334/node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -83,8 +83,8 @@
     "file": "_next/static/chunks/rolldown-runtime-C60lm6uB.js",
     "name": "rolldown-runtime"
   },
-  "_route-motion-DJg_cQo2.js": {
-    "file": "_next/static/chunks/route-motion-DJg_cQo2.js",
+  "_route-motion-D8ebgW6o.js": {
+    "file": "_next/static/chunks/route-motion-D8ebgW6o.js",
     "name": "route-motion",
     "imports": [
       "virtual:vinext-app-browser-entry",
@@ -92,7 +92,7 @@
     ]
   },
   "app/about/page.tsx": {
-    "file": "_next/static/chunks/page-D1xU1slc.js",
+    "file": "_next/static/chunks/page-C4tvkfuC.js",
     "name": "page",
     "src": "app/about/page.tsx",
     "isDynamicEntry": true,
@@ -114,7 +114,7 @@
     ]
   },
   "components/back-button.tsx": {
-    "file": "_next/static/chunks/back-button-D-JGycpo.js",
+    "file": "_next/static/chunks/back-button-DaN6_gLD.js",
     "name": "back-button",
     "src": "components/back-button.tsx",
     "isDynamicEntry": true,
@@ -122,11 +122,11 @@
       "_rolldown-runtime-C60lm6uB.js",
       "_chevron-left-BBpUbqqi.js",
       "_framework-D_rUT4EX.js",
-      "_route-motion-DJg_cQo2.js"
+      "_route-motion-D8ebgW6o.js"
     ]
   },
   "components/language.tsx": {
-    "file": "_next/static/chunks/language-DpJAXXx0.js",
+    "file": "_next/static/chunks/language-C38yzlef.js",
     "name": "language",
     "src": "components/language.tsx",
     "isDynamicEntry": true,
@@ -136,7 +136,7 @@
     ]
   },
   "components/liquid-cursor.tsx": {
-    "file": "_next/static/chunks/liquid-cursor-D9IuGCmu.js",
+    "file": "_next/static/chunks/liquid-cursor-B8B9ut1S.js",
     "name": "liquid-cursor",
     "src": "components/liquid-cursor.tsx",
     "isDynamicEntry": true,
@@ -148,7 +148,7 @@
     ]
   },
   "components/other-projects.tsx": {
-    "file": "_next/static/chunks/other-projects-DA7Uxm-1.js",
+    "file": "_next/static/chunks/other-projects-Crt-rnKi.js",
     "name": "other-projects",
     "src": "components/other-projects.tsx",
     "isDynamicEntry": true,
@@ -156,12 +156,12 @@
       "_rolldown-runtime-C60lm6uB.js",
       "_framework-D_rUT4EX.js",
       "components/language.tsx",
-      "_route-motion-DJg_cQo2.js",
+      "_route-motion-D8ebgW6o.js",
       "_project-catalogue-hXHrY-Iv.js"
     ]
   },
   "components/pdf-flipbook.tsx": {
-    "file": "_next/static/chunks/pdf-flipbook-B8Kw64VQ.js",
+    "file": "_next/static/chunks/pdf-flipbook-Dq-7FYLs.js",
     "name": "pdf-flipbook",
     "src": "components/pdf-flipbook.tsx",
     "isDynamicEntry": true,
@@ -177,7 +177,7 @@
     ]
   },
   "components/project-carousel.tsx": {
-    "file": "_next/static/chunks/project-carousel-BjSINDyH.js",
+    "file": "_next/static/chunks/project-carousel-BMReO-xb.js",
     "name": "project-carousel",
     "src": "components/project-carousel.tsx",
     "isDynamicEntry": true,
@@ -186,12 +186,12 @@
       "virtual:vinext-app-browser-entry",
       "_framework-D_rUT4EX.js",
       "components/language.tsx",
-      "_route-motion-DJg_cQo2.js",
+      "_route-motion-D8ebgW6o.js",
       "_project-catalogue-hXHrY-Iv.js"
     ]
   },
   "components/project-lightbox.tsx": {
-    "file": "_next/static/chunks/project-lightbox-1R88XNA1.js",
+    "file": "_next/static/chunks/project-lightbox-CF79KAiw.js",
     "name": "project-lightbox",
     "src": "components/project-lightbox.tsx",
     "isDynamicEntry": true,
@@ -214,7 +214,7 @@
     ]
   },
   "components/site-header.tsx": {
-    "file": "_next/static/chunks/site-header-dF0OC8jN.js",
+    "file": "_next/static/chunks/site-header-BuIH-HbF.js",
     "name": "site-header",
     "src": "components/site-header.tsx",
     "isDynamicEntry": true,
@@ -223,11 +223,11 @@
       "_createLucideIcon-CaA-8Azl.js",
       "_framework-D_rUT4EX.js",
       "components/language.tsx",
-      "_route-motion-DJg_cQo2.js"
+      "_route-motion-D8ebgW6o.js"
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-BGcvuwg9.js",
+    "file": "_next/static/chunks/index-BZiRbb63.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
