@@ -24,8 +24,8 @@
     navigating = true;
     root.dataset.pageTransition = 'leave';
     try { sessionStorage.setItem(key, JSON.stringify({ path: url.pathname, time: Date.now() })); } catch {}
-    recovery = setTimeout(reset, 10000);
-    setTimeout(() => location.assign(url.href), 140);
+    recovery = setTimeout(reset, 3000);
+    setTimeout(() => location.assign(url.href), 100);
   };
   document.addEventListener('click', event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -44,12 +44,12 @@
     });
     await Promise.race([
       Promise.all(images.map(img => img.decode?.().catch(() => {}) )),
-      new Promise(resolve => setTimeout(resolve, 1800)),
+      new Promise(resolve => setTimeout(resolve, 450)),
     ]);
     requestAnimationFrame(() => requestAnimationFrame(reset));
   };
   document.addEventListener('DOMContentLoaded', ready, { once: true });
   window.addEventListener('pageshow', event => { if (event.persisted) reset(); });
   // Always restore visibility, even if an image or hydration fails.
-  setTimeout(() => { if (root.dataset.pageTransition === 'enter') reset(); }, 2500);
+  setTimeout(() => { if (root.dataset.pageTransition === 'enter') reset(); }, 700);
 })();
